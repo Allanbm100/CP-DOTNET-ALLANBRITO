@@ -1,0 +1,16 @@
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\bin\Debug\net9.0\MicroPlay.Application.deps.json
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\bin\Debug\net9.0\MicroPlay.Application.dll
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\bin\Debug\net9.0\MicroPlay.Application.pdb
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\bin\Debug\net9.0\MicroPlay.Domain.dll
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\bin\Debug\net9.0\MicroPlay.Domain.pdb
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\MicroPlay.Application.csproj.AssemblyReference.cache
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\MicroPlay.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\MicroPlay.Application.AssemblyInfoInputs.cache
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\MicroPlay.Application.AssemblyInfo.cs
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\MicroPlay.Application.csproj.CoreCompileInputs.cache
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\MicroPlay.Application.sourcelink.json
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\MicroPla.3C722310.Up2Date
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\MicroPlay.Application.dll
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\refint\MicroPlay.Application.dll
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\MicroPlay.Application.pdb
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Application\obj\Debug\net9.0\ref\MicroPlay.Application.dll

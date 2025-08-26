@@ -1,0 +1,10 @@
+﻿@model MicroPlay.WebApp.Models.PokemonModel
+
+<h2>Adicionar Pokemon</h2>
+
+<form asp-action="AddPokemon" method="post">
+    <input type="hidden" asp-for="TreinadorId" />
+    <label>Nome do Pokemon (PokeAPI)</label>
+    <input type="text" name="pokemonName" />
+    <button type="submit">Adicionar</button>
+</form>

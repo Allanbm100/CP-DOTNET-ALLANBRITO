@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "6ReQETaaYwH8Sf0KjjnupuISZ4iusBZLrmaolCIVAkM=",
+  "Source": "MicroPlay.CatalogAPI",
+  "BasePath": "_content/MicroPlay.CatalogAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

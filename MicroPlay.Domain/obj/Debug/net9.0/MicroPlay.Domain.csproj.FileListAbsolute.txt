@@ -1,0 +1,12 @@
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\bin\Debug\net9.0\MicroPlay.Domain.deps.json
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\bin\Debug\net9.0\MicroPlay.Domain.dll
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\bin\Debug\net9.0\MicroPlay.Domain.pdb
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\obj\Debug\net9.0\MicroPlay.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\obj\Debug\net9.0\MicroPlay.Domain.AssemblyInfoInputs.cache
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\obj\Debug\net9.0\MicroPlay.Domain.AssemblyInfo.cs
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\obj\Debug\net9.0\MicroPlay.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\obj\Debug\net9.0\MicroPlay.Domain.sourcelink.json
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\obj\Debug\net9.0\MicroPlay.Domain.dll
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\obj\Debug\net9.0\refint\MicroPlay.Domain.dll
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\obj\Debug\net9.0\MicroPlay.Domain.pdb
+C:\Users\Allan\Desktop\Fiap\CP .NET\MicroPlay\MicroPlay.Domain\obj\Debug\net9.0\ref\MicroPlay.Domain.dll

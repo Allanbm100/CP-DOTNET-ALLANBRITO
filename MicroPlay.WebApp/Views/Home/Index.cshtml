@@ -1,0 +1,11 @@
+﻿@model List<MicroPlay.WebApp.Models.TreinadorModel>
+
+<h2>Treinadores</h2>
+<ul>
+    @foreach (var t in Model)
+    {
+        <li>
+            @t.Nome - <a href="@Url.Action("Pokemons", "Home", new { treinadorId = t.Id })">Ver Pokemons</a>
+        </li>
+    }
+</ul>
